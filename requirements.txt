@@ -1,0 +1,22 @@
+# Dependencies for the Pawpularity notebooks.
+# Originally developed on Kaggle with Python 3.7 and TensorFlow 2.4.1; versions
+# are left unpinned so the notebooks run on a current environment as well.
+
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+opencv-python
+Pillow
+imageio
+ImageHash
+matplotlib
+seaborn
+plotly
+tqdm
+joblib
+
+# Deep learning
+tensorflow            # provides keras
+torch                 # required by the YOLOv5 detection step (ultralytics/yolov5 via torch.hub)
